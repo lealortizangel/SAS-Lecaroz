@@ -1,0 +1,142 @@
+/* DEFINICION DE LOS COLORES GLOBALES (VARIABLES GLOBALES) PARA EL GRUPO LO */
+:root {
+  --color_institucional: #1e3a8a;
+  --color_institucional_hover: #172554; /* COLOR AL PASAR EL RATON */
+}
+
+/* FONDO DEGRADADO LIGERO */
+body {
+  background: linear-gradient(
+    135deg,
+    #f0f4f8 0%,
+    #dbeafe 100%
+  ); /* FONDO DEGRADADO CREADO CON "MATEMATICAS" Y NO CON IMAGEN */
+  font-family:/* EL TIPO DE LETRA SERA EL MISMO QUE EL DEL SISTEMA OPERATIVO PARA QUE SEA MAS RAPIDO DE RENDERIZAR */
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* ANIMACION DE LA TARJETA PRINCIPAL AL CARGAR */
+@-webkit-keyframes aparicion_suave {
+  from {
+    /* LA TARJETA ES INVISIBLE AL PRINCIPIO Y ESTA EN LA POSICION EN Y 15px */
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(
+      0
+    ); /* LA TARJETA ES VISIBLE Y LLEGA A SU POSICION ORIGINAL AL FINAL DE LA ANIMACION */
+  }
+}
+@keyframes aparicion_suave {
+  from {
+    /* LA TARJETA ES INVISIBLE AL PRINCIPIO Y ESTA EN LA POSICION EN Y 15px */
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(
+      0
+    ); /* LA TARJETA ES VISIBLE Y LLEGA A SU POSICION ORIGINAL AL FINAL DE LA ANIMACION */
+  }
+}
+
+/* CLASE PARA APLICAR LA ANIMACION AL INICIAR LA PAGINA, DURARA tS, INICIARA SUAVE Y FINALIZARA SUAVE AL FINAL SE MANTENDRA */
+.animar_entrada {
+  -webkit-animation: aparicion_suave 1s ease-out forwards;
+  animation: aparicion_suave 1s ease-out forwards;
+}
+
+/* TARJETA DEL FORMULARIO CON ESTILO "MODERNO" */
+.tarjeta_moderna {
+  background-color: #ffffff;
+  border-radius: 1.25rem; /* BORDES REDONDEADOS */
+  border: 1px solid rgba(0, 0, 0, 0.05); /* BORDE NEGRO DELGADO, CASI INVISIBLE */
+  box-shadow: 0 10px 40px rgba(30, 58, 138, 0.08); /* SOMBRA CON EL COLOR INSTITUCIONAL PARA EVITAR LA SOMBRA NEGRA COMUN, DESPLAZADA 10px */
+}
+
+/* PARTE SUPERIOR DEL FORMULARIO, DONDE ESTA EL LOGO */
+.parte_superior_tarjeta_moderna {
+  background-color: #f8fafc; /* FONDO GRIS, PARA DESTACAR DEL FONDO DE LA PAGINA*/
+  border-top-left-radius: 1.25rem; /* REDONDEA LA ESQUINA SUPERIOR IZQUIERDA PARA ENCAJAR CON LA TARJETA MODERNA */
+  border-top-right-radius: 1.25rem; /* REDONDEA LA ESQUINA SUPERIOR DERECHA PARA ENCAJAR CON LA TARJETA MODERNA */
+  padding: 1.5rem;
+  border-bottom: 1px solid #e2e8f0; /* GENERA UN SEPARADOR ENTRE LA PARTE SUPERIOR Y INFERIOR */
+}
+
+/* CARACTERISTICAS DE LA IMAGEN DEL LOGO */
+.imagen_logo_tarjeta_moderna img {
+  height: 120px; /* ALTURA */
+  width: 100%;
+  -o-object-fit: contain;
+  object-fit: contain; /* MODIFICA LA IMAGEN SIN DEFORMARLA, CORTARLA O ESTIRARLA, SEGUN LA ALTURA Y ANCHO */
+}
+
+/* INPUT CARACTERISTICAS FIJAS */
+.input_caracteristicas {
+  background-color: #f8fafc; /* FONDO GRIS CLARO */
+  border-radius: 0.75rem; /* BORDES REDONDEADOS */
+  border: 1px solid #e2e8f0; /* BORDE GRIS CLARO DELGADO */
+  transition: /* TRANSICION SUAVE AL HACER CLICK (FOCUS) EN EL INPUT */
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+/* INPUT CARACTERISTICAS AL HACER CLICK (FOCUS) */
+.input_caracteristicas:focus-within {
+  background-color: #ffffff; /* FONDO BLANCO AL HACER CLICK (FOCUS) */
+  border-color: var(
+    --color_institucional
+  ); /* BORDE CON EL COLOR INSTITUCIONAL AL HACER CLICK (FOCUS) */
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.15); /* SOMBRA CON EL COLOR INSTITUCIONAL AL HACER CLICK (FOCUS) */
+}
+
+.input_caracteristicas input {
+  background: transparent; /* FONDO TRANSPARENTE AL ESCRIBIR PARA QUE SE VEA EL FONDO DE LA CLASE PADRE Y NO DEL TEXTO */
+  border: none; /* BORDE TRANSPARENTE AL ESCRIBIR PARA QUE SE VEA EL BORDE DE LA CLASE PADRE Y NO DEL TEXTO */
+  box-shadow: none !important; /* ELIMINA LA SOMBRA DEL INPUT AL ESCRIBIR PARA QUE SE VEA LA SOMBRA DE LA CLASE PADRE Y NO DEL TEXTO */
+}
+
+/* INPUT CARACTERISTICAS PARA ICONOS */
+.input_caracteristicas .input-grupo-texto_iconos {
+  background: transparent;
+  border: none;
+  color: #64748b;
+}
+
+/* BOTON CARACTERISITCAS */
+.btn {
+  background-color: var(--color_institucional);
+  color: white; /* COLOR TEXTO DEL BOTON */
+  border: none; /* ELIMINA EL BORDE DEL BOTON GENERADO POR LOS NAVEGADORES */
+  border-radius: 0.75rem;
+  font-weight: 500; /* AUMENTA EL GROSOR DEL TEXTO */
+  transition: all 0.2s; /* TRANSICION SUAVE DE TODAS LAS CARACTERISTICAS AL PASAR EL RATON (HOVER)*/
+}
+
+/* BOTON CARACTERISITCAS AL PASAR EL RATON (HOVER) */
+.btn:hover {
+  background-color: var(--color_institucional_hover);
+  color: white; /* COLOR TEXTO DEL BOTON */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.3); /* SOMBRA CON EL COLOR INSTITUCIONAL AL PASAR EL RATON (HOVER) */
+}
+
+/* BOTON CARACTERISITCAS AL HACER CLICK (ACTIVE) */
+.btn:active {
+  transform: translateY(
+    0
+  ); /* AL HACER CLICK (ACTIVE) ELIMINA EL DESPLAZAMIENTO DEL BOTON DEBIDO AL HOVER  */
+}
+
+/* ESTILO TOAST O AVISO PARA EL USUARIO */
+.toast {
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}

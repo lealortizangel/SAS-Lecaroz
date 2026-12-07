@@ -1,0 +1,153 @@
+/* ========================================================================= */
+/* COLORES DE LECAROZ */
+/* ========================================================================= */
+/* VARIABLES GLOBALES DE ESTILO CON LOS COLORES DE LECAROZ */
+:root {
+  --lecaroz-cafe: #4a2e1b;
+  --lecaroz-cafe-claro: #6d4c3d;
+  --lecaroz-naranja: #f26522;
+  --lecaroz-crema: #fdfbf7;
+  --lecaroz-dorado: #d4af37;
+  --lecaroz-trigo: #f5eadd;
+}
+
+/* DEFINIENDO EL COLOR DE FONDO Y COLOR DE LA LETRA */
+body {
+  background-color: var(--lecaroz-crema);
+  color: var(--lecaroz-cafe);
+  /* SE UTILIZA PARA EVITAR LA RECARGA AUTOMATICA AL DESPLAZARSE POR LA VENTANA EN DISPOSITIVOS MOVILES, APLICA EN AMBOS EJES, EVITA LOS GESTOS DE IOS DE REGRESAR A LA PAGINA ANTERIOR, ETC*/
+  -ms-scroll-chaining: none;
+  overscroll-behavior: none;
+}
+
+/* ========================================================================= */
+/* CLASES PARA LA INTERFAZ DEL CORTE*/
+/* ========================================================================= */
+.barra-navegacion-lecaroz {
+  background-color: var(--lecaroz-cafe);
+  border-bottom: 4px solid var(--lecaroz-naranja);
+}
+
+/* SOMBRA box-shadow: 0 4px 12px rgba(74, 46, 27, 0.05) !important; , DESPLAZAMIENTO 0 EN EJE X, 4 EN EJE Y Y DIFUMINADO 12
+CON COLOR DE SOMBRA rgba(74, 46, 27 Y DIFUMINADO 5%) */
+.tarjeta-lecaroz {
+  background-color: #ffffff;
+  border: 1px solid #eae3d9;
+  box-shadow: 0 4px 12px rgba(74, 46, 27, 0.05) !important;
+}
+
+.texto-lecaroz-cafe {
+  color: var(--lecaroz-cafe) !important;
+}
+
+.texto-lecaroz-naranja {
+  color: var(--lecaroz-naranja) !important;
+}
+
+/* ========================================================================= */
+/* ESTILOS DEL ACORDEÓN (PANELES DESPLEGABLES) POR QUE FUERON ELIMINADOS POR EL FLUSH */
+/* ========================================================================= */
+
+/* margin-bottom: 0.5rem; SEPARACION INFERIOR DE 0.5rem */
+/* overflow: hidden; EVITA QUE LOS ELEMENTOS EXCEDAN EL CONTENEDOR */
+.accordion-item {
+  border: 1px solid #eae3d9;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem !important;
+  overflow: hidden;
+}
+
+/*  ESTILO CUANDO ESTA COLAPSADO, NO SE A DADO CLICK */
+.accordion-button {
+  background-color: var(--lecaroz-trigo);
+  color: var(--lecaroz-cafe);
+  font-weight: 700;
+}
+
+/* ESTILO CUANDO EL BOTON NO ESTA COLAPSADO (SE DIO CLICK), inset DIBUJA LA SOMBRA DENTRO DEL ELEMENTO */
+.accordion-button:not(.collapsed) {
+  background-color: var(--lecaroz-cafe);
+  color: #ffffff;
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.125);
+}
+
+/* ESTILO PARA LA FLECHA DEL ACORDEÓN, QUE CAMBIE DE COLOR ENTRE BLANCO Y NEGRO CUANDO ESTA COLAPSADO Y CUANDO CAMBIA A NO COLAPSADO
+ADEMAS TIENE LINEAS DE CODIGO PARA COMPATIBILIDAD CON SAFARI */
+.accordion-button:not(.collapsed)::after {
+  -webkit-filter: brightness(0) invert(1);
+  filter: brightness(0) invert(1);
+}
+
+/* ESTILO PARA EL BOTON CUANDO TIENE EL FOCO (CLICK) */
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(242, 101, 34, 0.25);
+}
+
+/* ========================================================================= */
+/* ESTILO DE LAS TABLAS Y FORMULARIOS */
+/* ========================================================================= */
+/* LE DA ESTILO A LA CABECERA DE LA TABLA */
+.tabla-lecaroz thead {
+  background-color: var(--lecaroz-trigo);
+  color: var(--lecaroz-cafe);
+  border-bottom: 2px solid var(--lecaroz-cafe-claro);
+}
+
+/* ESTILO PARA LAS ENTRADAS (INPUTS) COMPACTAS O SIMPLES DEL CORTE*/
+.entrada-compacta {
+  border: 1px solid #d6cdc4;
+  background-color: #fafafa;
+}
+
+/* ENTRADA PARA CUANDO TIENE EL FOCO (CLICK) */
+.entrada-compacta:focus {
+  border-color: var(--lecaroz-naranja) !important;
+  box-shadow: 0 0 0 0.2rem rgba(242, 101, 34, 0.2);
+}
+
+/* ========================================================================= */
+/* ESTILO DE LOS BOTONES */
+/* ========================================================================= */
+.boton-naranja {
+  background-color: var(--lecaroz-naranja);
+  color: white;
+  border: none;
+}
+
+/*  ESTILO PARA EL BOTON CUANDO SE PASA EL RATON POR ENCIMA */
+.boton-naranja:hover {
+  background-color: #d65519;
+  color: white;
+}
+
+.boton-contorno-lecaroz {
+  color: var(--lecaroz-cafe);
+  border-color: #d6cdc4;
+  background-color: white;
+}
+
+.boton-contorno-lecaroz:hover {
+  background-color: var(--lecaroz-trigo);
+  color: var(--lecaroz-cafe);
+}
+
+/* ========================================================================= */
+/* ESTILO DE LAS CAJAS, LOS TOTALES */
+/* ========================================================================= */
+.caja-total-positiva {
+  background-color: #eef7eb;
+  border: 1px solid #c3e6cb;
+  color: #28a745;
+}
+
+.caja-total-negativa {
+  background-color: #fcf0f0;
+  border: 1px solid #f5c6cb;
+  color: #dc3545;
+}
+
+.caja-total-neutra {
+  background-color: #f4f8fb;
+  border: 1px solid #b8daff;
+  color: #0056b3;
+}

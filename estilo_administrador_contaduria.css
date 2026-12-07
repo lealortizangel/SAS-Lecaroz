@@ -1,0 +1,131 @@
+/* PALETA DE COLORES LECAROZ */
+:root {
+  --lecaroz-cafe: #422618;
+  --lecaroz-naranja: #f36c21;
+  --lecaroz-naranja-hover: #d95c19;
+  --lecaroz-crema: #fdf8f5;
+  --lecaroz-cafe-claro: #7a6b63;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4ece6;
+}
+
+.barra-navegacion-lecaroz {
+  background-color: var(--lecaroz-cafe);
+  border-bottom: 5px solid var(--lecaroz-naranja);
+}
+
+.marca-navegacion {
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(66, 38, 24, 0.08);
+}
+
+.tarjeta-indicador {
+  transition: transform 0.2s ease;
+  border-left: 5px solid;
+  background-color: white;
+}
+.tarjeta-indicador:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(66, 38, 24, 0.15);
+}
+
+.titulo-indicador {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--lecaroz-cafe-claro);
+  letter-spacing: 0.5px;
+}
+
+.valor-indicador {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--lecaroz-cafe);
+  line-height: 1.2;
+  margin-top: 5px;
+}
+
+.subtitulo-indicador {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.tabla-lecaroz thead {
+  background-color: var(--lecaroz-cafe);
+  color: white;
+}
+.tabla-lecaroz th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  border-bottom: none;
+  padding: 12px;
+}
+.tabla-lecaroz tbody tr {
+  transition: background-color 0.2s;
+}
+.tabla-lecaroz tbody tr:hover {
+  background-color: var(--lecaroz-crema);
+}
+.tabla-lecaroz td {
+  vertical-align: middle;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #5a4b42;
+  border-color: #eaddd5;
+}
+
+.etiqueta-turno {
+  font-size: 0.7rem;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+.turno-matutino {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+}
+.turno-vespertino {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.boton-lecaroz {
+  background-color: var(--lecaroz-naranja);
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+.boton-lecaroz:hover {
+  background-color: var(--lecaroz-naranja-hover);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.nav-tabs .nav-link {
+  color: var(--lecaroz-cafe-claro);
+  font-weight: 600;
+  border: none;
+  padding: 12px 20px;
+}
+.nav-tabs .nav-link.active {
+  color: var(--lecaroz-cafe);
+  border-bottom: 3px solid var(--lecaroz-naranja);
+  background-color: transparent;
+}
+.nav-tabs .nav-link:hover:not(.active) {
+  color: var(--lecaroz-naranja);
+  border-bottom: 3px solid #eaddd5;
+}
